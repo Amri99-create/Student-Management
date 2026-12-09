@@ -10,8 +10,10 @@ node_modules/
 logs/
 *.log
 npm-debug.log*
-.pem
-.pub
+.aws/
+*.pem
+*.key
+*.pub
 # System files
 .DS_Store
 Thumbs.db
